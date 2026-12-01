@@ -1,8 +1,5 @@
-## Hi there 👋
-##Im ali a full stack developer
+## Hi there 👋 Im ali a full stack developer im also good at cooking and cleaning
 
-
-<!--
 **aliii1231/aliii1231** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
